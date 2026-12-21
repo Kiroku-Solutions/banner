@@ -15,15 +15,18 @@ body {
 }
 
 .flip {
-  all: unset;
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
   display: block;
   width: min(100% - 2rem, 1200px);
-  aspect-ratio: var(--ratio);
+  aspect-ratio: 1050 / 600;   /* ajusta a tus dimensiones reales */
   perspective: 1600px;
   cursor: pointer;
   border-radius: 12px;
 }
-
 .flip:focus-visible {
   outline: 3px solid #58a6ff;
   outline-offset: 4px;
