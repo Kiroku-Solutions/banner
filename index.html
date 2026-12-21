@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kiroku Solutions</title>
+  <meta name="description" content="Kiroku Solutions: producto, diseño e ingeniería de software.">
+  <link rel="preload" as="image" href="assets/Banner-Back.webp">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <button class="flip" type="button" aria-pressed="false"
+            aria-label="Girar el banner para ver más sobre Kiroku">
+      <span class="flip__inner">
+        <img class="flip__face flip__face--front"
+             src="assets/Banner-Front.webp" width="1920" height="600"
+             alt="Kiroku Solutions">
+        <img class="flip__face flip__face--back"
+             src="assets/Banner-Back.webp" width="1920" height="600"
+             alt="Kiroku Solutions: más sobre nosotros">
+      </span>
+    </button>
+  </main>
+  <script src="flip.js" defer></script>
+</body>
+</html>
